@@ -1,0 +1,30 @@
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+__pycache__/
+*.pyc
+media/
+staticfiles/
+
+# Node
+node_modules/
+dist/
+build/
+.eslintcache
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.tar
